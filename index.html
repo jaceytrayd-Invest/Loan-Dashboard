@@ -1,302 +1,125 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loan Agreement Term Sheet — JaceyTrayd vs Daniel Christopher</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            margin: 20px;
-            background: #f6f8fb;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        header {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        header h1 {
-            font-size: 24px;
-            margin: 0;
-        }
-        header p {
-            margin: 4px 0;
-            color: #6b7280;
-        }
-        .intro-section {
-            background: #fff;
-            border-radius: 8px;
-            padding: 16px;
-            margin-bottom: 20px;
-            border: 1px solid #eee;
-            text-align: center;
-            font-size: 14px;
-            color: #374151;
-        }
-        .party-section {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin: 24px 0;
-        }
-        .party-card {
-            flex: 1;
-            background: #fff;
-            border-radius: 8px;
-            padding: 16px;
-            margin: 0 10px;
-            border: 1px solid #eee;
-        }
-        .party-card h2 {
-            margin: 0 0 8px 0;
-            font-size: 18px;
-        }
-        .party-card p {
-            margin: 4px 0;
-            color: #6b7280;
-        }
-        .vs-circle {
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: #2563eb;
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-        }
-        .profile-card {
-            background: #fff;
-            border-radius: 8px;
-            padding: 16px;
-            margin-bottom: 20px;
-            border: 1px solid #eee;
-        }
-        .profile-card h2 {
-            margin: 0 0 8px 0;
-            font-size: 18px;
-        }
-        .profile-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 16px;
-        }
-        .profile-item {
-            background: #f9fafb;
-            padding: 10px;
-            border-radius: 8px;
-        }
-        .profile-label {
-            font-size: 12px;
-            color: #6b7280;
-            margin-bottom: 4px;
-        }
-        .profile-value {
-            font-weight: 600;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13px;
-            background: #fff;
-            border-radius: 8px;
-        }
-        th, td {
-            padding: 10px;
-            text-align: left;
-            border-bottom: 1px solid #eee;
-        }
-        th {
-            background: #f0f0f0;
-            color: #6b7280;
-        }
-        .status-paid { color: green; font-weight: 600; }
-        .status-unpaid { color: red; font-weight: 600; }
-        .status-yet-to-settle { color: orange; font-weight: 600; }
-        select { font-size: 13px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Agreement Term Sheet — JaceyTrayd vs Daniel Christopher</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body { font-family: sans-serif; margin: 20px; background: #f6f8fb; }
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 20px; }
+header h1 { font-size: 24px; margin: 0; }
+header p { margin: 4px 0; color: #6b7280; }
+.party-section { display:flex; justify-content:space-between; margin: 24px 0; }
+.party-card { flex:1; background:#fff; border-radius:8px; padding:16px; margin:0 10px; border:1px solid #eee; text-align:center; }
+.party-card h2 { margin:0 0 8px; }
+.vs-circle { width:40px; height:40px; border-radius:50%; background:#2563eb; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:bold; }
+.profile-card { background:#fff; border-radius:8px; padding:16px; margin-bottom:20px; border:1px solid #eee; }
+.profile-card h2 { margin:0 0 8px; }
+.profile-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; }
+.profile-item { background:#f9fafb; padding:10px; border-radius:8px; }
+.profile-label { font-size:12px; color:#6b7280; margin-bottom:4px; }
+.profile-value { font-weight:600; }
+table { width:100%; border-collapse:collapse; font-size:13px; background:#fff; border-radius:8px; margin-top:16px; }
+th, td { padding:10px; text-align:left; border-bottom:1px solid #eee; }
+th { background:#f0f0f0; color:#6b7280; }
+.status-paid { color:green; font-weight:600; }
+.status-unpaid { color:red; font-weight:600; }
+.status-yet-to-settle { color:orange; font-weight:600; }
+select { font-size:13px; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Loan Agreement Term Sheet</h1>
-            <p>Between Lender and Borrower | Peer-to-Peer Lending</p>
-        </header>
+<div class="container">
+<header>
+<h1>Loan Agreement Term Sheet</h1>
+<p>Between Lender and Borrower | Peer-to-Peer Lending</p>
+</header>
 
-        <!-- Friendly Introduction -->
-        <section class="intro-section">
-            <p>This is a friendly agreement between family to keep things clear and simple. Below are the details of our loan arrangement, laid out to ensure we're all on the same page!</p>
-        </section>
+<section class="party-section">
+<div class="party-card">
+<h2>Daniel Christopher</h2>
+<p>Lender</p>
+</div>
+<div class="vs-circle">VS</div>
+<div class="party-card">
+<h2>John Christopher</h2>
+<p>Representing <strong>JaceyTrayd</strong></p>
+<p>Borrower</p>
+</div>
+</section>
 
-        <!-- Parties Section -->
-        <section class="party-section">
-            <div class="party-card">
-                <h2>Daniel Christopher</h2>
-                <p>Lender</p>
-            </div>
-            <div class="vs-circle">VS</div>
-            <div class="party-card">
-                <h2>John Christopher</h2>
-                <p>Representing <strong>JaceyTrayd</strong></p>
-                <p>Borrower</p>
-            </div>
-        </section>
+<section class="profile-card">
+<h2>Agreement Details</h2>
+<div class="profile-grid">
+<div class="profile-item"><div class="profile-label">Investment Type</div><div class="profile-value">Peer-to-Peer Lending</div></div>
+<div class="profile-item"><div class="profile-label">Relationship</div><div class="profile-value">Brother</div></div>
+<div class="profile-item"><div class="profile-label">Contract Duration</div><div class="profile-value">30 Months</div></div>
+<div class="profile-item"><div class="profile-label">Repayment Terms</div><div class="profile-value">₹18,000 interest monthly + ₹3,00,000 principal at maturity</div></div>
+<div class="profile-item"><div class="profile-label">Principal Investment</div><div class="profile-value">₹3,00,000</div></div>
+<div class="profile-item"><div class="profile-label">Monthly Interest</div><div class="profile-value">₹18,000</div></div>
+<div class="profile-item"><div class="profile-label">Total Interest</div><div class="profile-value">₹5,40,000</div></div>
+<div class="profile-item"><div class="profile-label">Total Repayment</div><div class="profile-value">₹8,40,000</div></div>
+</div>
+</section>
 
-        <!-- Agreement Details -->
-        <section class="profile-card">
-            <h2>Agreement Details</h2>
-            <div class="profile-grid">
-                <div class="profile-item">
-                    <div class="profile-label">Investment Type</div>
-                    <div class="profile-value">Peer-to-Peer Lending</div>
-                </div>
-                <div class="profile-item">
-                    <div class="profile-label">Relationship</div>
-                    <div class="profile-value">Brother</div>
-                </div>
-                <div class="profile-item">
-                    <div class="profile-label">Contract Duration</div>
-                    <div class="profile-value">30 Months</div>
-                </div>
-                <div class="profile-item">
-                    <div class="profile-label">Repayment Terms</div>
-                    <div class="profile-value">₹18,000 interest monthly + ₹3,00,000 principal at maturity</div>
-                </div>
-                <div class="profile-item">
-                    <div class="profile-label">Principal Investment</div>
-                    <div class="profile-value">₹3,00,000</div>
-                    <div class="profile-label">Due at maturity</div>
-                </div>
-                <div class="profile-item">
-                    <div class="profile-label">Monthly Interest</div>
-                    <div class="profile-value">₹18,000</div>
-                    <div class="profile-label">Fixed for 30 months</div>
-                </div>
-                <div class="profile-item">
-                    <div class="profile-label">Total Interest</div>
-                    <div class="profile-value">₹5,40,000</div>
-                    <div class="profile-label">Accrued over 30 months</div>
-                </div>
-                <div class="profile-item">
-                    <div class="profile-label">Total Repayment</div>
-                    <div class="profile-value">₹8,40,000</div>
-                    <div class="profile-label">Interest + Principal</div>
-                </div>
-            </div>
-        </section>
+<section>
+<h3>Repayment Schedule</h3>
+<canvas id="balanceChart" height="150"></canvas>
+<table>
+<thead>
+<tr><th>Month</th><th>Type</th><th>Payment</th><th>Cumulative Paid</th><th>Principal Remaining</th><th>Status</th></tr>
+</thead>
+<tbody id="scheduleBody"></tbody>
+</table>
+</section>
+</div>
 
-        <!-- Table: Schedule -->
-        <section>
-            <h3>Repayment Schedule</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Date</th>
-                        <th>Payment</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
-                <tbody id="scheduleBody"></tbody>
-            </table>
-        </section>
-    </div>
+<script>
+// Config
+const config = { principal:300000, monthlyInterest:18000, months:30, startDate:new Date(2025,9,1), adminPassword:'MyLoan2025' };
 
-    <script>
-        const config = {
-            principal: 300000,
-            monthlyInterest: 18000,
-            months: 30,
-            startDate: new Date(2025, 9, 1), // October 2025
-            adminPassword: 'MyLoan2025'
-        };
+// Format
+const formatCurrency=v=>`₹ ${v.toLocaleString('en-IN')}`;
+const formatMonth=date=>date.toLocaleString('en-US',{month:'short',year:'numeric'});
 
-        const formatCurrency = (value) => {
-            if (value === config.principal) return '300k';
-            if (value === config.monthlyInterest) return '18k';
-            return `₹${value.toLocaleString('en-IN')}`;
-        };
-        const formatDate = (date) => date.toLocaleString('en-US', { month: 'short', year: 'numeric' });
+// LocalStorage
+const loadStatuses=()=>{try{return JSON.parse(localStorage.getItem('paymentStatuses')||'{}')}catch{return{}}};
+const saveStatuses=statuses=>{try{localStorage.setItem('paymentStatuses',JSON.stringify(statuses))}catch{}};
 
-        const loadStatuses = () => {
-            try {
-                return JSON.parse(localStorage.getItem('paymentStatuses') || '{}');
-            } catch {
-                return {};
-            }
-        };
+// Generate schedule
+const generateSchedule=()=>{
+let schedule=[],cumulative=0,statuses=loadStatuses();
+for(let i=1;i<=config.months;i++){cumulative+=config.monthlyInterest;const date=new Date(config.startDate.getFullYear(),config.startDate.getMonth()+i-1,1),monthKey=`month-${i}`;schedule.push({month:i,date,type:'Interest',payment:config.monthlyInterest,cumulative: cumulative,principalRemaining:config.principal,status:statuses[monthKey]||'Yet to Settle'})}
+cumulative+=config.principal;const finalDate=new Date(config.startDate.getFullYear(),config.startDate.getMonth()+config.months,1);schedule.push({month:config.months+1,date:finalDate,type:'Principal',payment:config.principal,cumulative:cumulative,principalRemaining:0,status:statuses[`month-${config.months+1}`]||'Yet to Settle'});
+return schedule;
+};
 
-        const saveStatuses = (statuses) => {
-            try {
-                localStorage.setItem('paymentStatuses', JSON.stringify(statuses));
-            } catch { }
-        };
+// Render schedule
+const renderSchedule=(schedule,isAdmin=false)=>{
+const tbody=document.getElementById('scheduleBody');
+tbody.innerHTML=schedule.map(row=>{
+const statusCell=isAdmin?`<select onchange="updateStatus('month-${row.month}',this.value)"><option value="Yet to Settle" ${row.status==='Yet to Settle'?'selected':''}>Yet to Settle</option><option value="Paid" ${row.status==='Paid'?'selected':''}>Paid</option><option value="Not Paid" ${row.status==='Not Paid'?'selected':''}>Not Paid</option></select>`:`<span class="status-${row.status.toLowerCase().replace(/ /g,'-')}">${row.status}</span>`;
+return `<tr><td>${row.month}. ${formatMonth(row.date)}</td><td>${row.type}</td><td>${formatCurrency(row.payment)}</td><td>${formatCurrency(row.cumulative)}</td><td>${formatCurrency(row.principalRemaining)}</td><td>${statusCell}</td></tr>`;
+}).join('');
+};
 
-        const generateSchedule = () => {
-            const schedule = [];
-            const statuses = loadStatuses();
+// Update status
+window.updateStatus=(monthKey,status)=>{const statuses=loadStatuses();statuses[monthKey]=status;saveStatuses(statuses);renderSchedule(generateSchedule(),true)};
 
-            for (let i = 1; i <= config.months; i++) {
-                const date = new Date(config.startDate.getFullYear(), config.startDate.getMonth() + i - 1, 1);
-                const monthKey = `month-${i}`;
-                schedule.push({
-                    date,
-                    payment: config.monthlyInterest,
-                    status: statuses[monthKey] || 'Yet to Settle'
-                });
-            }
+// Initialize
+const init=()=>{
+const urlParams=new URLSearchParams(window.location.search),isAdmin=urlParams.get('admin')===config.adminPassword,schedule=generateSchedule();
+renderSchedule(schedule,isAdmin);
+// Chart
+const ctx=document.getElementById('balanceChart').getContext('2d');
+new Chart(ctx,{type:'line',data:{labels:schedule.map(r=>formatMonth(r.date)),datasets:[{label:'Cumulative Paid',data:schedule.map(r=>r.cumulative),borderColor:'#2563eb',backgroundColor:'rgba(37,99,235,0.08)',tension:0.25,borderWidth:2,pointRadius:2}]}});
+};
 
-            const finalMonthKey = `month-${config.months + 1}`;
-            schedule.push({
-                date: new Date(config.startDate.getFullYear(), config.startDate.getMonth() + config.months, 1),
-                payment: config.principal,
-                status: statuses[finalMonthKey] || 'Yet to Settle'
-            });
-
-            return schedule;
-        };
-
-        const renderSchedule = (schedule, isAdmin = false) => {
-            const tbody = document.getElementById('scheduleBody');
-            tbody.innerHTML = schedule.map((row, index) => {
-                const monthKey = `month-${index + 1}`;
-                const status = row.status || 'Yet to Settle';
-                const statusCell = isAdmin ? `
-                    <select onchange="updateStatus('${monthKey}', this.value)">
-                        <option value="Yet to Settle" ${status === 'Yet to Settle' ? 'selected' : ''}>Yet to Settle</option>
-                        <option value="Paid" ${status === 'Paid' ? 'selected' : ''}>Paid</option>
-                        <option value="Not Paid" ${status === 'Not Paid' ? 'selected' : ''}>Not Paid</option>
-                    </select>
-                ` : `<span class="status-${status.toLowerCase().replace(/ /g, '-')}">${status}</span>`;
-
-                return `
-                    <tr>
-                        <td>${formatDate(row.date)}</td>
-                        <td>${formatCurrency(row.payment)}</td>
-                        <td>${statusCell}</td>
-                    </tr>
-                `;
-            }).join('');
-        };
-
-        window.updateStatus = (monthKey, status) => {
-            const statuses = loadStatuses();
-            statuses[monthKey] = status;
-            saveStatuses(statuses);
-            renderSchedule(generateSchedule(), true);
-        };
-
-        const init = () => {
-            const urlParams = new URLSearchParams(window.location.search);
-            const isAdmin = urlParams.get('admin') === config.adminPassword;
-            const schedule = generateSchedule();
-            renderSchedule(schedule, isAdmin);
-        };
-
-        init();
-    </script>
+init();
+</script>
 </body>
 </html>
